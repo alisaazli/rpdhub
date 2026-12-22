@@ -1,5 +1,10 @@
 # Changelog
 
+## Build 0.9.0
+
+- Riqab (part 1), for the Owner and approved users only: mark residents, extra details, monthly Senarai Maklumat in Excel and PDF. Needs the 0.9.0 SQL.
+- Fix: iPhone no longer zooms in when typing in a form.
+
 ## Build 0.8.7
 
 - Staff and Admin can edit or delete their own expense until the Owner approves it (rejected ones can be edited and sent again). Needs the 0.8.7 SQL functions.
