@@ -1,5 +1,10 @@
 # Changelog
 
+## Build 0.8.7
+
+- Staff and Admin can edit or delete their own expense until the Owner approves it (rejected ones can be edited and sent again). Needs the 0.8.7 SQL functions.
+- Approvals shown as cards. Approve/Reject stops if the sender changed or deleted the submission meanwhile.
+
 ## Build 0.8.6
 
 - Fix: the X button on a scanned receipt page now removes that page.
