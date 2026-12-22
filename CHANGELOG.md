@@ -1,5 +1,11 @@
 # Changelog
 
+## Build 0.8.3
+
+- Admission documents (photos and PDFs) now saved in Supabase private storage (bucket rpd-documents). Owner and Admin add, Owner removes, Auditor views.
+- Admissions summary boxes tidied (Pending Refund spans the full row on phones).
+- Note: Backup file does not include documents kept in Supabase.
+
 ## Build 0.8.2
 
 - New Pending Refund box on Admissions (count and total RM; tap to list only those residents).
