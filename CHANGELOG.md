@@ -1,5 +1,10 @@
 # Changelog
 
+## Build 0.8.4
+
+- Home: new Admissions button for Owner; Admin's "Record fee" renamed Admissions.
+- Residents page: Admissions button and Pending Refund box (tap to open the Admissions list filtered to pending refunds).
+
 ## Build 0.8.3
 
 - Admission documents (photos and PDFs) now saved in Supabase private storage (bucket rpd-documents). Owner and Admin add, Owner removes, Auditor views.
