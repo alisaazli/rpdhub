@@ -1,5 +1,9 @@
 # Changelog
 
+## Build 0.8.6
+
+- Fix: the X button on a scanned receipt page now removes that page.
+
 ## Build 0.8.5
 
 - Scan receipt: camera photo is cropped, straightened, cleaned and saved as a PDF (several pages allowed). Receipt is required for Staff.
