@@ -1,5 +1,14 @@
 # Changelog
 
+## Build 0.8.5
+
+- Scan receipt: camera photo is cropped, straightened, cleaned and saved as a PDF (several pages allowed). Receipt is required for Staff.
+- Approvals: Owner can open the receipt before approving. Bigger Review button on Home.
+- Category is no longer chosen automatically; a suggestion can be tapped.
+- Reports: on the same day, money in is listed before money out, then by time recorded.
+- Fix: the form is no longer cleared when returning to the app from the camera.
+- Removed "prototype" wording.
+
 ## Build 0.8.4
 
 - Home: new Admissions button for Owner; Admin's "Record fee" renamed Admissions.
