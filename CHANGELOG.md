@@ -1,5 +1,9 @@
 # Changelog
 
+## Build 0.9.3
+
+- Laporan Kuning: separate stamp for the preparer and the operator; signature lines stay level in Word; a section title no longer separates from its table.
+
 ## Build 0.9.2 (includes 0.9.1)
 
 - Riqab (part 2): monthly grades with tap buttons, copy from last month, and Laporan Kuning (the MAIS Word form, parts A to E) in Word and PDF, with optional signature and stamp. Needs the 0.9.1 SQL.
