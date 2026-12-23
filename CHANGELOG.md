@@ -1,5 +1,10 @@
 # Changelog
 
+## Build 0.9.8 (security)
+
+- Libraries are now stored with the app at fixed versions instead of loaded from an outside site: supabase-js 2.121.0, jsPDF 4.2.1 (was 2.5.2), SheetJS 0.18.5, ExcelJS 4.4.0, JSZip 3.10.1. Tesseract removed (not used).
+- Content Security Policy: the app may only talk to its own site, its Supabase project and Google Fonts.
+
 ## Build 0.9.7
 
 - Riqab document checklist (5 documents per resident) with upload, view and a list of what is missing. Files in Admission Details can be given a type. Needs the 0.9.7 SQL.
