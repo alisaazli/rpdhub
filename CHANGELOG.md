@@ -1,5 +1,18 @@
 # Changelog
 
+## Build 0.9.20
+
+- Zakat: the Payment Advice (PA) is a number for each month, not a file. Warns when the same number was used before.
+
+## Build 0.9.19
+
+- Zakat documents (terms form, approval letter, Payment Advice slips) for zakat applicants. Needs the 0.9.19 SQL.
+- Zakat smaller than the fee: the balance owed by the family is shown and can be recorded; a refund is never more than the zakat received by default.
+
+## Build 0.9.18
+
+- Admissions: Zakat button (Owner and Admin) for residents marked as zakat applicants. Records the zakat Cash In and the refund to the family for a month the next of kin paid first; shows when a refund is still owed.
+
 ## Build 0.9.17
 
 - Documents: scan with the camera (corner crop, colour or black and white) or choose from Photos or Files, in Admissions and in the Riqab checklist.
