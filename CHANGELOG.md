@@ -1,5 +1,17 @@
 # Changelog
 
+## Build 0.9.6
+
+- Fee payments can carry a receipt number (optional, unique, next number suggested, can be added later). Laporan Kuning takes No Resit from the fee record. Needs the 0.9.6 SQL.
+
+## Build 0.9.5 (includes 0.9.4)
+
+- Laporan Kuning: Riqab DIP shows total, discharged after the 15th, discharged by the 15th; every grade of a discharged resident needs a comment; the MAIS due date is shown.
+
+## Build 0.9.4
+
+- Laporan Kuning (Word): table lines are set on every cell, so they also show in phone previews; table headings stay with their first row; part B says TIADA when empty.
+
 ## Build 0.9.3
 
 - Laporan Kuning: separate stamp for the preparer and the operator; signature lines stay level in Word; a section title no longer separates from its table.
