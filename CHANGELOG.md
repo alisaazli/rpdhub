@@ -1,5 +1,9 @@
 # Changelog
 
+## Build 0.9.7
+
+- Riqab document checklist (5 documents per resident) with upload, view and a list of what is missing. Files in Admission Details can be given a type. Needs the 0.9.7 SQL.
+
 ## Build 0.9.6
 
 - Fee payments can carry a receipt number (optional, unique, next number suggested, can be added later). Laporan Kuning takes No Resit from the fee record. Needs the 0.9.6 SQL.
