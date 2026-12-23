@@ -1,5 +1,9 @@
 # Changelog
 
+## Build 0.9.9
+
+- Receipts scanned in the app are shown inside the app; the PDF link stays for other files.
+
 ## Build 0.9.8 (security)
 
 - Libraries are now stored with the app at fixed versions instead of loaded from an outside site: supabase-js 2.121.0, jsPDF 4.2.1 (was 2.5.2), SheetJS 0.18.5, ExcelJS 4.4.0, JSZip 3.10.1. Tesseract removed (not used).
