@@ -1,5 +1,9 @@
 # Changelog
 
+## Build 0.9.12
+
+- Receipt scanner: colour (default) or black and white; the choice is remembered on the phone.
+
 ## Build 0.9.11
 
 - Settings has a Manage section for the Owner (Categories, Trash, Drafts, Learned categories), because these pages had no link on a phone.
