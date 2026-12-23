@@ -1,5 +1,5 @@
-const CACHE = "rpd-hub-0912";
-const CORE = ["./", "./index.html", "./manifest.json", "./icon.svg", "./icon-192.png", "./icon-512.png", "./rpd-logo-approved.jpeg", "./rpd-letterhead-logo.png", "./lib-supabase.js?v=0912", "./lib-jspdf.js?v=0912"];
+const CACHE = "rpd-hub-0914";
+const CORE = ["./", "./index.html", "./manifest.json", "./icon.svg", "./icon-192.png", "./icon-512.png", "./rpd-logo-approved.jpeg", "./rpd-letterhead-logo.png", "./lib-supabase.js?v=0914", "./lib-jspdf.js?v=0914"];
 self.addEventListener("install", event => { event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE.map(u => new Request(u, { cache: "reload" }))))); self.skipWaiting(); });
 self.addEventListener("activate", event => { event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key))))); self.clients.claim(); });
 /* Online: always check for the newest file. Offline: use the saved copy. */

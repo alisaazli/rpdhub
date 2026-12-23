@@ -1,5 +1,13 @@
 # Changelog
 
+## Build 0.9.14
+
+- Admin expense form: Cash Out only, receipt required, no Save Draft (Admin has no Drafts page). Fees, deposits and pocket money are recorded as before.
+
+## Build 0.9.13
+
+- Admin Home: "New resident" always opens the resident form. For an Admin with a petty cash wallet it opened Add expense instead.
+
 ## Build 0.9.12
 
 - Receipt scanner: colour (default) or black and white; the choice is remembered on the phone.
