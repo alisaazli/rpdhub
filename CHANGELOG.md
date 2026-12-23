@@ -1,5 +1,21 @@
 # Changelog
 
+## Build 0.9.17
+
+- Documents: scan with the camera (corner crop, colour or black and white) or choose from Photos or Files, in Admissions and in the Riqab checklist.
+- Tambah cepat reads payment notes such as 9/12_dis (December 2026 paid on 9 December).
+
+## Build 0.9.16
+
+- Residents: "Tambah cepat" (Owner) adds residents who were here before the app, one form each. Paste the WhatsApp message and the form fills itself. Deposit and December 2026 are marked paid without a Cash In.
+- Admission date can be corrected. Notes show in the resident profile.
+
+## Build 0.9.15
+
+- Monthly fee can change from a chosen month. Earlier months keep the old fee; reminders, unpaid list, payment form, refund and Laporan Kuning use the fee of their own month. Fee history shows in the admission.
+- Residents admitted before the app: the payment form starts at December 2026 (or the first month recorded), not at the admission month.
+- Resident code removed from the screens (it was optional and unused).
+
 ## Build 0.9.14
 
 - Admin expense form: Cash Out only, receipt required, no Save Draft (Admin has no Drafts page). Fees, deposits and pocket money are recorded as before.
