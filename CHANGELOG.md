@@ -1,5 +1,14 @@
 # Changelog
 
+## Build 0.9.11
+
+- Settings has a Manage section for the Owner (Categories, Trash, Drafts, Learned categories), because these pages had no link on a phone.
+
+## Build 0.9.10
+
+- Staff and Admin no longer choose a category; the Owner sets it when approving, with a suggestion from the description.
+- Subcategories are saved in the database, so every phone sees the same list. Needs the 0.9.10 SQL.
+
 ## Build 0.9.9
 
 - Receipts scanned in the app are shown inside the app; the PDF link stays for other files.
