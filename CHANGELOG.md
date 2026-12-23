@@ -1,5 +1,11 @@
 # Changelog
 
+## Build 0.9.2 (includes 0.9.1)
+
+- Riqab (part 2): monthly grades with tap buttons, copy from last month, and Laporan Kuning (the MAIS Word form, parts A to E) in Word and PDF, with optional signature and stamp. Needs the 0.9.1 SQL.
+- Riqab registration number is automatic and locked; tap Ubah to change it.
+- Home greets everyone by name.
+
 ## Build 0.9.0
 
 - Riqab (part 1), for the Owner and approved users only: mark residents, extra details, monthly Senarai Maklumat in Excel and PDF. Needs the 0.9.0 SQL.
