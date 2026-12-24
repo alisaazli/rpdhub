@@ -1,5 +1,9 @@
 # Changelog
 
+## Build 0.9.21
+
+- Approve: the Owner can correct the date of an expense, for example to the day a claim was paid back.
+
 ## Build 0.9.20
 
 - Zakat: the Payment Advice (PA) is a number for each month, not a file. Warns when the same number was used before.
