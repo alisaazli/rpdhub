@@ -1,5 +1,22 @@
 # Changelog
 
+## Build 0.9.26
+
+- Resident documents: Borang Pendaftaran RPD is required; Borang Pendaftaran Riqab, IC, referral letter and OKU card if any.
+- New admission: the document list (scan or choose a file) opens right after saving.
+
+## Build 0.9.25
+
+- Resident documents follow the RPD registration form: Borang Pendaftaran RPD, IC, referral letter and passport photo for everyone; OKU card if any; the two MAIS forms for Riqab. Needs the 0.9.25 SQL.
+
+## Build 0.9.23
+
+- Resident profile: documents (scan or choose a file) for every resident, for Owner and Admin. When a resident is marked as Riqab the same files show in the Riqab page.
+
+## Build 0.9.22
+
+- Resident profile: Riqab documents button (scan or choose a file) for Riqab residents.
+
 ## Build 0.9.21
 
 - Approve: the Owner can correct the date of an expense, for example to the day a claim was paid back.
