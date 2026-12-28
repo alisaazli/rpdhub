@@ -1,5 +1,20 @@
 # Changelog
 
+## Build 0.9.28
+
+- Categories follow the RPD cash book, in alphabetical order. "Pelatih" is now "Penghuni" (Laporan Kuning keeps the MAIS wording). Needs the 0.9.28 SQL.
+- The Admin with Riqab access can add expenses and pick a category. The plus button opens the expense form. The Owner still approves.
+- Discharge refunds are recorded separately: deposit, balance of the fee, pocket money.
+- Transactions can carry a receipt/invoice/slip number and the payee or payer.
+- Reports are for one account at a time: bank, Bank 2, or each petty cash. Top-ups show as one line.
+- Bank 2 and "Pindah duit" for transfers between RPD accounts.
+- Residents: extra next of kin, relationship, referring hospital, and a "Belum lengkap" list.
+- New document type: Pengesahan Pemastautin.
+
+## Build 0.9.27
+
+- Staff and Admin expenses: "Paid from" has a third choice, Direct payment to merchant, for bills RPD pays straight to the shop.
+
 ## Build 0.9.26
 
 - Resident documents: Borang Pendaftaran RPD is required; Borang Pendaftaran Riqab, IC, referral letter and OKU card if any.
