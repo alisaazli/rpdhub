@@ -1,5 +1,12 @@
 # Changelog
 
+## Build 0.9.30
+
+- Registration, deposit and transport are asked only with a new resident's first fee.
+- New layout for the message to the family: bank account first, then the resident's details and one line per payment.
+- The Save button shows the month and the amounts.
+- Clearer Top-up, Pindah duit and Add expense buttons.
+
 ## Build 0.9.29
 
 - New page "Bayaran waris". The office records payments (fee, pocket money, registration, deposit, transport); the Owner ticks the ones that are in the bank. Everything else is posted by the database in one step. Needs the 0.9.29 SQL.
