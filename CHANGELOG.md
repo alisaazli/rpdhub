@@ -1,5 +1,13 @@
 # Changelog
 
+## Build 0.9.29
+
+- New page "Bayaran waris". The office records payments (fee, pocket money, registration, deposit, transport); the Owner ticks the ones that are in the bank. Everything else is posted by the database in one step. Needs the 0.9.29 SQL.
+- Fees can be paid in parts. A month counts as paid when the full fee is in.
+- Receipts with an automatic number (2027-0001). A wrong receipt is marked BATAL, never deleted.
+- "Inform waris": ready WhatsApp message for each confirmed payment.
+- Zakat by PA number: the bank list and the family's PA numbers are matched automatically, with approval periods and "Return (zakat received)".
+
 ## Build 0.9.28
 
 - Categories follow the RPD cash book, in alphabetical order. "Pelatih" is now "Penghuni" (Laporan Kuning keeps the MAIS wording). Needs the 0.9.28 SQL.
